@@ -1,8 +1,12 @@
-
-import TopNavigation from "./components/navigation/TopNavigation";
+import MainNavigation from "./components/navigation/MainNavigation";
+import MegaMenu from "./components/navigation/MegaMenu";
 
 function App() {
-  return <TopNavigation/>
+  return (
+    <>
+      <MainNavigation />
+    </>
+  );
 }
 
 export default App;
