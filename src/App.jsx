@@ -1,12 +1,8 @@
-import { Handbag, Heart, User } from "lucide-react";
-import Icon from "./components/ui/Icon";
+
+import TopNavigation from "./components/navigation/TopNavigation";
 
 function App() {
-  return (
-    <Icon>
-      <User/>
-    </Icon>
-  );
+  return <TopNavigation/>
 }
 
 export default App;
