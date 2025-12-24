@@ -11,7 +11,7 @@ const SearchBar = () => {
       <input
         type="text"
         placeholder="Search"
-        className="border-none outline-none w-30 placeholder:text-gray-500 font-normal "
+        className="border-none outline-none w-35 placeholder:text-gray-500 font-normal "
       />
     </div>
   );
