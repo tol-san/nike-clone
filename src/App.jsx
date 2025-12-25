@@ -5,9 +5,10 @@ import Slide from "./components/Hero/Slide";
 import Button from "./components/ui/Button";
 import { Play } from "lucide-react";
 import HeroSection from "./components/sections/HeroSection";
+import ImageGrid2 from "./components/Hero/ImageGrid2";
 
 function App() {
-  return <HeroSection />;
+  return <ImageGrid2/>
 }
 
 export default App;
