@@ -6,9 +6,10 @@ import Button from "./components/ui/Button";
 import { Play } from "lucide-react";
 import HeroSection from "./components/sections/HeroSection";
 import ImageGrid2 from "./components/Hero/ImageGrid2";
-
+import ImageGrid3 from "./components/Hero/ImageGrid3";
+import SpotlightSection from "./components/sections/SpotlightSection";
 function App() {
-  return <ImageGrid2/>
+  return <Home/>
 }
 
 export default App;

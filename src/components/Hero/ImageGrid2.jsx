@@ -3,7 +3,7 @@ import image2 from '../../assets/home/nike-just-do-it-2.avif'
 import TextOnImage from '../ui/TextOnImage'
 const ImageGrid2 = () => {
   return (
-    <div className="grid grid-cols-1 md:grid-cols-2 ">
+    <div className="grid grid-cols-1 md:grid-cols-2 mb-17">
       <div className=" relative ">
         <img src={image1} alt="Image 1" className=" block w-full h-full" />
         <TextOnImage
