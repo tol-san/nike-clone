@@ -4,16 +4,10 @@ import MegaMenu from "./components/navigation/MegaMenu";
 import Slide from "./components/Hero/Slide";
 import Button from "./components/ui/Button";
 import { Play } from "lucide-react";
+import HeroSection from "./components/sections/HeroSection";
 
 function App() {
-  return (
-    <div className="bg-black w-screen h-screen">
-      <Button>Shop
-        <Play fill="black"  size={16} className="inline ml-1.5"/>
-      </Button>
-     
-    </div>
-  );
+  return <HeroSection />;
 }
 
 export default App;
