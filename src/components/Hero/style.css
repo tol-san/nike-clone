@@ -143,7 +143,7 @@
 }
 
 
-.mySwiper :global(.swiper-pagination-bullet) {
+.mySwiper :global(.swiper-pagination-bullets) {
 .mySwiper :global(.swiper-pagination-bullet) {
   width: 8px !important;
   height: 8px !important;
@@ -152,10 +152,10 @@
   opacity: 1 !important;
 }
 
-.mySwiper :global(.swiper-pagination-bullet-active) {
+.mySwiper :global(.swiper-pagination-bullets-active) {
   background-color: rgba(117, 117, 117, 1) !important;
-  width: 10px !important;
-  height: 10px !important;
+  width: 6px !important;
+  height: 6px !important;
 }
 
 
@@ -163,4 +163,24 @@
   bottom: 32px !important;
   z-index: 11;
 }
+}
+
+
+.mySwiper .swiper-pagination {
+  bottom: 32px !important;
+  z-index: 11;
+}
+
+.mySwiper .swiper-pagination-bullet {
+  width: 5px;
+  height: 5px;
+  margin: 0 6px;
+  background-color: rgba(158, 158, 158, 0.6);
+  opacity: 1;
+  transition: all 0.3s ease;
+}
+
+.mySwiper .swiper-pagination-bullet-active {
+  background-color: rgba(255, 255, 255, 1);
+  transform: scale(1.3);
 }
