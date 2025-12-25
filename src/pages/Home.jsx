@@ -1,8 +1,16 @@
-import React from 'react'
+
 import MainNavigation from '../components/navigation/MainNavigation'
+import TopNavigation from '../components/navigation/TopNavigation'
+import Slide from '../components/Hero/Slide'
 
 const Home = () => {
-  return <MainNavigation/>
+  return (
+    <>
+      <TopNavigation/>
+      <MainNavigation />
+      <Slide/>
+    </>
+  );
 }
 
 export default Home

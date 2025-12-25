@@ -4,7 +4,7 @@ import MegaMenu from "./components/navigation/MegaMenu";
 import Slide from './components/Hero/Slide'
 
 function App() {
-  return <Slide />;
+  return <Home/>
 }
 
 export default App;
