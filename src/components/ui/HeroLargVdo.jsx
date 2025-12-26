@@ -1,13 +1,15 @@
-import React from 'react'
 
-const HeroLargVdo = ({vdo}) => {
+const HeroLargVdo = ({ vdo }) => {
   return (
     <div>
-        <video autoPlay loop>
-            <source src={vdo}/>
-        </video>
+      <video
+        autoPlay
+        loop
+        src={vdo}
+        className=" w-screen aspect-6/7 md:aspect-auto object-cover md:object-contain"
+      ></video>
     </div>
-  )
-}
+  );
+};
 
-export default HeroLargVdo
+export default HeroLargVdo;

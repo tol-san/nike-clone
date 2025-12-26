@@ -11,8 +11,12 @@ import SpotlightSection from "./components/sections/SpotlightSection";
 import Footer from "./components/ui/Footer";
 import Men from "./pages/Men";
 import HeroLargVdo from "./components/ui/HeroLargVdo";
+import PageNavigation from "./components/sections/PageNavigation";
+import NewsSwiper from "./components/sections/NewsSwiper";
+import {banners} from './pages/banners'
+
 function App() {
-  return <Men/>
+  return <NewsSwiper banners={banners}/>
 }
 
 export default App;
