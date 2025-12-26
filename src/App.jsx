@@ -9,8 +9,10 @@ import ImageGrid2 from "./components/Hero/ImageGrid2";
 import ImageGrid3 from "./components/Hero/ImageGrid3";
 import SpotlightSection from "./components/sections/SpotlightSection";
 import Footer from "./components/ui/Footer";
+import Men from "./pages/Men";
+import HeroLargVdo from "./components/ui/HeroLargVdo";
 function App() {
-  return <Home/>
+  return <Men/>
 }
 
 export default App;
