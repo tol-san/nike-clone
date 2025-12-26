@@ -8,6 +8,7 @@ import HeroSection from "./components/sections/HeroSection";
 import ImageGrid2 from "./components/Hero/ImageGrid2";
 import ImageGrid3 from "./components/Hero/ImageGrid3";
 import SpotlightSection from "./components/sections/SpotlightSection";
+import Footer from "./components/ui/Footer";
 function App() {
   return <Home/>
 }
