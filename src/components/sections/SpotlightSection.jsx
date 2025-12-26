@@ -1,4 +1,7 @@
+import React from "react";
+
 import logo from "../../assets/icons/nike.svg";
+import { navData } from "./spotlightNavigationData";
 
 const SpotlightSection = ({ data }) => {
   return (
@@ -24,8 +27,10 @@ const SpotlightSection = ({ data }) => {
       </ul>
 
       <section className=" flex flex-col items-center ">
-        <span className="mb-2"><img src={logo} alt="" /></span>
-        <ul className=" flex text-lg font-medium space-x-4">
+        <span className="mb-2">
+          <img src={logo} alt="" />
+        </span>
+        <ul className=" flex text-lg font-medium mb-26 space-x-4">
           <li>
             <a href="#">Find a Store</a>
           </li>
@@ -40,6 +45,28 @@ const SpotlightSection = ({ data }) => {
           </li>
         </ul>
       </section>
+
+      <ul className="flex text-lg font-medium justify-between text-nike-black max-w-4xl mx-auto px-5 group">
+        {navData.map(({ id, title, items }) => (
+          <li key={id} className="w-1/4">
+            <div className="max-h-40 overflow-hidden group-hover:max-h-[999px] transition-all duration-300">
+              <h4 className=" mb-5 text-base font-semibold">{title}</h4>
+              <ul className="">
+                {items.map((item, idx) => (
+                  <li className="mb-3" key={idx}>
+                    <a
+                      href=""
+                      className="inline-block text-nike-gray-500 hover:text-nike-black hover:font-semibold transition-colors duration-150"
+                    >
+                      {item}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </li>
+        ))}
+      </ul>
     </section>
   );
 };
