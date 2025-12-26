@@ -6,11 +6,11 @@ import { navData } from "./spotlightNavigationData";
 const SpotlightSection = ({ data }) => {
   return (
     <section>
-      <div className=" my-24 text-center">
-        <h1 className=" uppercase font-[Impact] text-7xl font-bold mb-1">
+      <div className=" my-24 text-center ">
+        <h1 className=" uppercase font-[Impact] text-7xl font-bold mb-2  tracking-wide ">
           SPOTLIGHT
         </h1>
-        <p className=" text-[16px] ">
+        <p className=" text-[16px] font-medium">
           Classic silhouettes and cutting-edge innovation to build your game
           from the ground up.
         </p>
@@ -26,11 +26,11 @@ const SpotlightSection = ({ data }) => {
         ))}
       </ul>
 
-      <section className=" flex flex-col items-center ">
+      <section className=" flex flex-col py-6 items-center">
         <span className="mb-2">
-          <img src={logo} alt="" />
+          <img src={logo} alt="" className="w-14 h-14 mb-4"/>
         </span>
-        <ul className=" flex text-lg font-medium mb-26 space-x-4">
+        <ul className=" flex text-lg font-medium  mb-26 space-x-4">
           <li>
             <a href="#">Find a Store</a>
           </li>
@@ -46,11 +46,11 @@ const SpotlightSection = ({ data }) => {
         </ul>
       </section>
 
-      <ul className="flex text-lg font-medium justify-between text-nike-black max-w-4xl mx-auto px-5 group">
+      <ul className="flex mb-28 text-[16px] font-bold justify-between text-nike-black max-w-4xl mx-auto px-5 group">
         {navData.map(({ id, title, items }) => (
           <li key={id} className="w-1/4">
-            <div className="max-h-40 overflow-hidden group-hover:max-h-[999px] transition-all duration-300">
-              <h4 className=" mb-5 text-base font-semibold">{title}</h4>
+            <div className="max-h-48 overflow-hidden group-hover:max-h-[999px] transition-all duration-300">
+              <h4 className=" mb-8 text-lg text-black/80 ">{title}</h4>
               <ul className="">
                 {items.map((item, idx) => (
                   <li className="mb-3" key={idx}>

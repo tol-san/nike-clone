@@ -5,7 +5,7 @@ import icon from '../../assets/icons/download.png'
 
 const Footer = () => {
   return (
-    <footer className="border-t border-gray-300  pt-12 pb-12 text-gray-700 font-medium">
+    <footer className="  pt-14 pb-12 text-gray-700 font-medium border-t border-black/10 ">
       <div className=" ml-8 px-6">
         <div className="grid max-w-4xl grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8 mb-8">
           {footerData.map((col) => (
@@ -13,10 +13,10 @@ const Footer = () => {
               <h5 className="text-sm font-semibold mb-8 text-nike-black">
                 {col.title}
               </h5>
-              <ul className="space-y-3 text-sm">
+              <ul className="space-y-3 text-sm font-semibold text-black/60">
                 {col.items.map((item, i) => (
                   <li key={i}>
-                    <a className="hover:text-nike-black" href={item.href}>
+                    <a className="" href={item.href}>
                       {item.label}
                     </a>
                   </li>
@@ -26,7 +26,7 @@ const Footer = () => {
           ))}
         </div>
 
-        <div className=" pt-16 flex flex-col md:flex-row items-center justify-between text-sm text-gray-600">
+        <div className=" pt-16 flex flex-col md:flex-row items-center justify-between text-sm font-semibold text-black/60">
           <div className="flex flex-wrap items-center gap-4 mb-12">
             <div className="mb-3 md:mb-0">
               © 2025 Nike, Inc. All Rights Reserved
