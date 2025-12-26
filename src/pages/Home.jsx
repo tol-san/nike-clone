@@ -11,7 +11,7 @@ const Home = () => {
       <TopNavigation />
       <MainNavigation />
       <HeroSection />
-      <SpotlightSection data={products}/>
+      <SpotlightSection data={products} />
     </>
   );
 };
