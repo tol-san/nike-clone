@@ -16,7 +16,7 @@ import NewsSwiper from "./components/sections/NewsSwiper";
 import {banners} from './pages/banners'
 
 function App() {
-  return <NewsSwiper banners={banners}/>
+  return <Men/>
 }
 
 export default App;
