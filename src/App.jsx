@@ -13,10 +13,11 @@ import Men from "./pages/Men";
 import HeroLargVdo from "./components/ui/HeroLargVdo";
 import PageNavigation from "./components/sections/PageNavigation";
 import NewsSwiper from "./components/sections/NewsSwiper";
-import {banners} from './pages/banners'
+import { banners } from "./pages/banners";
+import TopNavigation from "./components/layout/Header/TopNavigation";
 
 function App() {
-  return <Men/>
+  return <TopNavigation />;
 }
 
 export default App;
