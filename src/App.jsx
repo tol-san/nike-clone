@@ -1,6 +1,6 @@
-import Home from "./pages/Home";
-import MainNavigation from "./components/navigation/MainNavigation";
-import MegaMenu from "./components/navigation/MegaMenu";
+import Home from "./pages/HomePage";
+import MainNavigation from "./components/layout/Header/MainNavigation";
+import MegaMenu from "./components/layout/Header/MegaMenu";
 import Slide from "./components/Hero/Slide";
 import Button from "./components/ui/Button";
 import { Play } from "lucide-react";
@@ -15,9 +15,10 @@ import PageNavigation from "./components/sections/PageNavigation";
 import NewsSwiper from "./components/sections/NewsSwiper";
 import { banners } from "./pages/banners";
 import TopNavigation from "./components/layout/Header/TopNavigation";
+import HomePage from "./pages/HomePage";
 
 function App() {
-  return <TopNavigation />;
+  return <HomePage/>
 }
 
 export default App;

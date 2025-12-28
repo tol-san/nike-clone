@@ -5,7 +5,7 @@ const TopNavigation = () => {
   return (
     <div className=" py-1.5 bg-nike-gray-200 hidden lg:block">
       <Container>
-        <div className="flex justify-between items-center">
+        <div className="flex justify-between items-center px-4">
           <nav>
             <ul className="flex items-center ">
               <li>
