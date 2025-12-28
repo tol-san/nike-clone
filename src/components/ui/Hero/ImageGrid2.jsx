@@ -1,6 +1,6 @@
-import image1 from '../../assets/home/nike-just-do-it-1.avif'
-import image2 from '../../assets/home/nike-just-do-it-2.avif'
-import TextOnImage from '../ui/TextOnImage'
+import image1 from '../../../assets/home/nike-just-do-it-1.avif'
+import image2 from '../../../assets/home/nike-just-do-it-2.avif'
+import TextOnImage from '../TextOnImage'
 const ImageGrid2 = () => {
   return (
     <div className="grid grid-cols-1 md:grid-cols-2 mb-17">

@@ -1,9 +1,8 @@
-import React from "react";
-
 import logo from "../../assets/icons/nike.svg";
-import { navData } from "./spotlightNavigationData";
+import { navData } from "../../data/spotlightNavigationData";
+import { products } from "../../pages/spotlightData";
 
-const SpotlightSection = ({ data }) => {
+const SpotlightSection = ({ data = products }) => {
   return (
     <section>
       <div className=" my-24 text-center ">
@@ -28,7 +27,7 @@ const SpotlightSection = ({ data }) => {
 
       <section className=" flex flex-col py-6 items-center">
         <span className="mb-2">
-          <img src={logo} alt="" className="w-14 h-14 mb-4"/>
+          <img src={logo} alt="" className="w-14 h-14 mb-4" />
         </span>
         <ul className=" flex text-lg font-medium  mb-26 space-x-4">
           <li>

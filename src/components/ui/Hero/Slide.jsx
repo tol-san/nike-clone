@@ -2,13 +2,13 @@ import React, { useRef } from "react";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 
-import Button from '../ui/Button'
+import Button from '../Button'
 import {Play} from 'lucide-react'
 
-import vdo1 from "../../assets/videos/video1.mp4";
-import vdo2 from "../../assets/videos/video2.mp4";
-import vdo3 from "../../assets/videos/video3.mp4";
-import vdo4 from "../../assets/videos/video4.mp4";
+import vdo1 from "../../../assets/videos/video1.mp4";
+import vdo2 from "../../../assets/videos/video2.mp4";
+import vdo3 from "../../../assets/videos/video3.mp4";
+import vdo4 from "../../../assets/videos/video4.mp4";
 
 import "swiper/css";
 import "swiper/css/pagination";
